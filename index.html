@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vladimir Blando - Senior IT Professional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: #e4e4e4;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #00d4ff 0%, #00ff88 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #a8b2d1;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .contact-info a {
+            color: #64ffda;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: #667eea;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #00ff88;
+            padding-bottom: 10px;
+        }
+
+        .summary {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #ccd6f6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #00d4ff;
+        }
+
+        .skill-category h3 {
+            color: #a8b2d1;
+            margin-bottom: 12px;
+            font-size: 1.1em;
+        }
+
+        .skill-category p {
+            color: #8892b0;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+        }
+
+        .experience-item h3 {
+            color: #ccd6f6;
+            font-size: 1.3em;
+            margin-bottom: 5px;
+        }
+
+        .company {
+            color: #64ffda;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .period {
+            color: #8892b0;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .experience-item ul {
+            list-style-position: inside;
+            color: #a8b2d1;
+        }
+
+        .experience-item li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+        }
+
+        .achievements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .achievement-card {
+            background: rgba(100, 255, 218, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        .achievement-card p {
+            color: #ccd6f6;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8892b0;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .subtitle {
+                font-size: 1.1em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Vladimir Franciz S. Blando</h1>
+            <p class="subtitle">Senior IT Professional | Systems Administrator | IT Manager</p>
+        </header>
+
+        <div class="section">
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Senior IT Professional with 30+ years of progressive experience in systems administration, cloud infrastructure, and IT management. Proven expertise in leading technical teams, managing complex enterprise environments, and implementing scalable solutions across Linux, Windows, and cloud platforms. Strong background in automation, cybersecurity, and remote operations with a track record of optimizing infrastructure performance and reducing operational costs.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Operating Systems</h3>
+                    <p>Linux (Server & Desktop), Windows (Server & Desktop), MacOS</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Virtualization & Cloud</h3>
+                    <p>Proxmox, OpenStack, VMware, AWS, DigitalOcean, Azure, GCP</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Containerization</h3>
+                    <p>Docker, Kubernetes</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Automation & Orchestration</h3>
+                    <p>Ansible, Terraform, Bash Scripting</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Monitoring Tools</h3>
+                    <p>NinjaOne RMM, Nagios, Zabbix, Grafana, Prometheus, Kibana, Checkmk</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Security</h3>
+                    <p>Bitdefender GravityZone, Endpoint Security, SIEM, Vulnerability Management</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <footer>
+            <p>Generated using Claude.AI</p>
+        </footer>
+    </div>
+</body>
+</html>
